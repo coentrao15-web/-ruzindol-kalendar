@@ -1,8 +1,8 @@
 {
-  "updated_utc": "2026-12-01T03:46:27.846482+00:00",
-  "future_matches": 27,
+  "updated_utc": "2026-12-02T04:18:59.690650+00:00",
+  "future_matches": 26,
   "calendar_matches": 30,
-  "recent_results": 3,
+  "recent_results": 4,
   "matches_with_confirmed_tv_channel": 2,
   "provisional_kickoff_times": 15,
   "reminder": "5 minutes before",
@@ -10,7 +10,7 @@
   "tv_source": "https://tv-program.sk",
   "oneplay_source": "https://www.oneplaysport.cz/program?date=YYYY-MM-DD",
   "flashscore_link": "https://www.flashscore.sk/tim/bayern/nVp0wiqd/program/",
-  "flashscore_exact_match_links": 71,
+  "flashscore_exact_match_links": 70,
   "iphone_shortcut": "Otvoriť Flashscore",
   "tv_channels_checked": [
     "Nova Sport 1",
