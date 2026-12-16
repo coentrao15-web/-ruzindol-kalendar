@@ -1,8 +1,8 @@
 {
-  "updated_utc": "2026-12-15T05:33:14.413481+00:00",
-  "meetings": 9,
-  "planned_found": 54,
-  "invitations_found": 1,
+  "updated_utc": "2026-12-16T03:53:29.610024+00:00",
+  "meetings": 13,
+  "planned_found": 58,
+  "invitations_found": 0,
   "meetings_with_minutes": 8,
   "minutes": {
     "2025-03-03": {
@@ -62,7 +62,7 @@
       "title": "Zápisnica zo zasadnutia OZ_8_2026"
     }
   },
-  "sha256": "e3c8caf5231296b448afbbd8d581a3801db4d621be79d23594e9278ad255e98c",
+  "sha256": "bf71092b3fbc8a4ffbdf7eddc1e7e729089fa552c9a2e880ffb5dffa70ff704e",
   "sources": [
     "https://www.ruzindol.sk/samosprava/terminy-zasadnutia-oz/",
     "https://www.ruzindol.sk/seniori/obecny-urad/zverejnovanie/uradna-tabula/",
