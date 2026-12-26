@@ -1,9 +1,9 @@
 {
-  "updated_utc": "2026-12-25T11:37:54.408153+00:00",
+  "updated_utc": "2026-12-26T11:04:18.676781+00:00",
   "events": 23,
-  "confirmed_events_from_sources": 0,
+  "confirmed_events_from_sources": 2,
   "cancelled_months_from_sources": 0,
-  "next_event": "2027-01-04T18:00:00+01:00",
+  "next_event": "2027-01-11T18:00:00+01:00",
   "regular_schedule": "spravidla prvý pondelok v mesiaci o 18:00",
   "source_mode": "confirmed dates from official page, regular schedule as fallback",
   "location": "Kostol Najsvätejšej Trojice, Štefánikova 45, Trnava",
